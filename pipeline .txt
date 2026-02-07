@@ -1,0 +1,29 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Checkout') {
+            steps {
+                echo "Checking out source code"
+            }
+        }
+
+        stage('Build') {
+            steps {
+                echo "Running build stage"
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo "Running test stage"
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo "Running deploy stage"
+            }
+        }
+    }
+}
